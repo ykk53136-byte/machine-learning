@@ -1,8 +1,8 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.9.11)  20 MAY 2026 20:58
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.9.11)  21 MAY 2026 12:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**./mrrfs_report.tex
+**mrrfs_report.tex
 (./mrrfs_report.tex
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -721,6 +721,8 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 [2]
 
+[3]
+
 Package fontspec Info: 
 (fontspec)             Could not resolve font "FangSong/BI" (it probably
 (fontspec)             doesn't exist).
@@ -748,11 +750,11 @@ Package fontspec Info:
 
 
 
-[3]
-
 [4]
 
-[5] (./mrrfs_report.aux)
+[5]
+
+[6] (./mrrfs_report.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/07/14>
@@ -762,11 +764,11 @@ Package rerunfilecheck Info: File `mrrfs_report.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  17520 strings out of 473831
- 376415 string characters out of 5733137
- 793691 words of memory out of 5000000
+ 376413 string characters out of 5733137
+ 784691 words of memory out of 5000000
  40331 multiletter control sequences out of 15000+600000
  569943 words of font info for 113 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 93i,8n,111p,548b,496s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 93i,8n,111p,546b,496s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on mrrfs_report.pdf (5 pages).
+Output written on mrrfs_report.pdf (6 pages).

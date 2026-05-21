@@ -24,13 +24,16 @@
 \thispagestyle{empty}
 
 \maketitle
-\thispagestyle{empty}
 
+\thispagestyle{empty}
+\newpage
 \begin{center}
 {\heiti\Large 摘要}
 \end{center}
 
 无监督特征选择旨在没有类别标签参与训练的条件下，从高维数据中选择少量具有代表性的原始特征。针对高维数据中冗余特征和噪声特征容易削弱聚类结构的问题，本文实现了一种基于回归学习及流形结构保持的无监督特征选择方法，即 MR-RFS（Manifold-Regularized Regression-based Feature Selection）。该方法首先构造样本近邻图，并利用图拉普拉斯矩阵的谱嵌入结果生成伪标签；随后建立从原始特征空间到伪标签空间的回归模型，在目标函数中同时引入回归重构项、流形正则项和 $\ell_{2,1}$ 行稀疏正则项。优化过程中采用迭代重加权策略处理非光滑稀疏项，并通过共轭梯度法求解每轮线性方程。实验在 JAFFE、MNIST、TOX\_171、Yale 和 lung 五个数据集上进行，以 KMeans 聚类结果的 ACC、NMI 和 ARI 作为评价指标。实验结果表明，MR-RFS 在部分数据集上能够用较少特征保持较好的潜在聚类结构，但其性能对图构造、参数设置和目标特征数较为敏感。
+
+代码仓库链接：https://github.com/ykk53136-byte/machine-learning
 
 \noindent\textbf{关键词：} 无监督特征选择；流形学习；回归学习；图拉普拉斯；$\ell_{2,1}$ 正则化
 
