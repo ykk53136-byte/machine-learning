@@ -1,4 +1,4 @@
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
 *.pyo
@@ -9,7 +9,7 @@ __pycache__/
 venv/
 env/
 
-# IDE
+# IDE settings
 .idea/
 .vscode/
 
@@ -18,3 +18,9 @@ env/
 Thumbs.db
 
 
+# Build and temporary files
+build/
+dist/
+*.egg-info/
+*.tmp
+*.bak
